@@ -1,0 +1,17 @@
+body {
+    background-color: white;
+}
+header h1 {
+  color: #000000;
+}
+main h2{    
+    color: #7b0602f5;
+}
+button {
+  background: #855e5e;        
+}
+footer{
+    background-color: #a6c4fb;
+    color: red;
+    margin-top: 40px;
+}
